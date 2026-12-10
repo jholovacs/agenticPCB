@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.uv/
+*.raw
+*.log
+*.erc
+.DS_Store
+Thumbs.db
+tmp/
+.work/
+.env
+.env.local
+*.env.local
+
+# User design projects (created by project_create); keep the folder itself.
+projects/*
+!projects/.gitkeep
+!projects/README.md
+
+# Downloaded third-party binaries/jars
+tools/*
+!tools/.gitkeep
+

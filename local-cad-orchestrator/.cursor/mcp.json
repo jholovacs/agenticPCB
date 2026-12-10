@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "cad-orchestrator": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "${workspaceFolder}/local-cad-orchestrator",
+        "cad-orchestrator"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
